@@ -1,0 +1,49 @@
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-color: #0b3d91;
+        color: white;
+        font-family: Arial;
+
+        text-align: center;
+    }
+
+    .pai {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .filho {
+        background-color: #1c5fd4;
+        padding: 20px;
+        border-radius: 10px;
+        width: 250px;
+    }
+
+    h1 {
+        color: yellow;
+    }
+
+    input {
+        padding: 8px;
+        width: 80%;
+        text-align: center;
+    }
+
+    button {
+        padding: 8px;
+        background-color: red;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    #demo2, #demo3, #demo4 {
+        background-color: yellow;
+        color: black;
+        margin-top: 5px;
+    }
+</style>
